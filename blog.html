@@ -132,15 +132,31 @@
   <main class="flex-grow pt-20">
     
     <!-- 1. Hero Section -->
-    <section class="py-20 md:py-28 bg-emerald-50 dark:bg-[#061814] border-b border-emerald-100 dark:border-emerald-900/40">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 animate-fade-in-up">
-        <span class="text-brand-primary dark:text-emerald-300 font-semibold uppercase tracking-wider text-xs sm:text-sm">Expert Resources</span>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-outfit text-slate-900 dark:text-white leading-tight">
-          Soil Insights: Agronomy & Soil Science Blog
-        </h1>
-        <p class="text-slate-600 dark:text-slate-300 max-w-xl mx-auto text-sm md:text-base font-normal leading-relaxed">
-          Technical guides, soil microbiome insights, and expert agronomist perspectives on building drought-resilient farmland.
-        </p>
+    <section class="py-16 md:py-24 bg-emerald-50 dark:bg-[#061814] border-b border-emerald-100 dark:border-emerald-900/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left side: Text Content (exact text preserved, no text added) -->
+          <div class="lg:col-span-7 space-y-4 text-left rtl:text-right animate-fade-in-up">
+            <span class="text-brand-primary dark:text-emerald-300 font-semibold uppercase tracking-wider text-xs sm:text-sm">Expert Resources</span>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-outfit text-slate-900 dark:text-white leading-tight">
+              Soil Insights: Agronomy &amp; Soil Science Blog
+            </h1>
+            <p class="text-slate-600 dark:text-slate-300 max-w-xl text-sm md:text-base font-normal leading-relaxed">
+              Technical guides, soil microbiome insights, and expert agronomist perspectives on building drought-resilient farmland.
+            </p>
+          </div>
+
+          <!-- Right side: Separate Image -->
+          <div class="lg:col-span-5 animate-fade-in-up">
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-emerald-100 dark:border-emerald-900/50 group">
+              <img src="https://www.lpu.in/blog/wp-content/uploads/2026/08/Soil-is-Breathing-Understanding-the-Living-Foundation-of-Sustainable-Agronomy.jpg" 
+                   alt="Soil Insights Agronomy Blog" 
+                   class="w-full h-72 sm:h-80 md:h-96 object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
@@ -164,7 +180,7 @@
           <!-- Post 1 -->
           <article class="flex flex-col bg-slate-50 dark:bg-[#071e17] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all border border-slate-100 dark:border-emerald-900/40 group">
             <div class="h-64 overflow-hidden">
-              <img src="https://cloudfront.jove.com/CDNSource/teasers/66926.jpg" 
+              <img src="https://eu-images.contentstack.com/v3/assets/bltdd43779342bd9107/blt61ccf2787f40a1f1/642c7edb02d89e10f3f8c4e5/dfp-whaigwood-biome-makers-biological-soil-test.jpg?disable=upscale&width=1200&height=630&fit=crop" 
                    alt="Soil microbiome laboratory testing" 
                    class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
             </div>
@@ -190,7 +206,7 @@
           <!-- Post 2 -->
           <article class="flex flex-col bg-slate-50 dark:bg-[#071e17] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all border border-slate-100 dark:border-emerald-900/40 group">
             <div class="h-64 overflow-hidden">
-              <img src="https://extension.psu.edu/media/catalog/product/9/0/902faff8aa75969477512e1304dbeb57.jpeg?quality=80&bg-color=255,255,255&fit=bounds&height=448&width=676&canvas=676:448" 
+              <img src="https://images.theconversation.com/files/732741/original/file-20260428-57-h2ouq0.jpg?ixlib=rb-4.1.1&rect=586%2C1681%2C4658%2C2329&q=45&auto=format&w=668&h=334&fit=crop" 
                    alt="Multi species cover crop field" 
                    class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
             </div>
@@ -216,7 +232,7 @@
           <!-- Post 3 -->
           <article class="last-card-md flex flex-col bg-slate-50 dark:bg-[#071e17] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-all border border-slate-100 dark:border-emerald-900/40 group">
             <div class="h-64 overflow-hidden">
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf0skZa7umZtyGvAp9F8IWTn2Bo2q8exW2GbfbVnxQRE5vVcLP_dVRD3Q&s=10" 
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvxFfIp5h_-nDsNWQeBF-5yx8ry_-9SIXMusTggJOERcjTAUG5DXCYjGg&s=10" 
                    alt="Adaptive rotational grazing pasture" 
                    class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
             </div>
@@ -277,14 +293,18 @@
             </ul>
           </div>
 
-          <!-- Image/Stat -->
-          <div class="lg:col-span-5 relative">
-            <div class="absolute -inset-4 rounded-3xl bg-gradient-to-tr from-brand-secondary to-brand-primary opacity-10 blur-xl dark:opacity-20"></div>
-            <div class="relative glass-card p-8 rounded-3xl shadow-xl text-center space-y-4">
-              <div class="w-16 h-16 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 text-brand-secondary flex items-center justify-center mx-auto shadow-sm">
-                <i data-lucide="sprout" class="w-8 h-8 text-emerald-500"></i>
+          <!-- Image & Stat Column -->
+          <div class="lg:col-span-5 space-y-6 relative">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 dark:border-emerald-900/40 group">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOucSi0YLmEC6PljnGV-5yl58nzhpf7copkv7x-nZHtdytlhGACZiSJo&s=10" 
+                   alt="Quick Soil Management Tips for Farm Resilience" 
+                   class="w-full h-56 sm:h-64 object-cover object-center group-hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="relative glass-card p-6 sm:p-8 rounded-3xl shadow-xl text-center space-y-3">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-50 dark:bg-emerald-950/30 text-brand-secondary flex items-center justify-center mx-auto shadow-sm">
+                <i data-lucide="sprout" class="w-6 h-6 text-emerald-500"></i>
               </div>
-              <p class="text-4xl font-extrabold text-slate-900 dark:text-white font-outfit">95%</p>
+              <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-outfit">95%</p>
               <h3 class="font-bold text-slate-900 dark:text-white text-base">Biological Activity Boost</h3>
               <p class="text-xs text-slate-400 font-normal leading-relaxed">
                 Of client farms transitioning to TerraSoil biological cover crop prescriptions report verified increases in soil organic carbon and microbial vitality.
